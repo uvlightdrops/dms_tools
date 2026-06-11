@@ -1,0 +1,9 @@
+*.swp
+*.swo
+tmp/
+# test*
+out.*
+__pycache__/
+_bak_*
+
+.idea
